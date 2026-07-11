@@ -22,7 +22,7 @@ Play drum sounds using either keyboard keys or mouse clicks while enjoying smoot
 
 ## 🚀 Live Demo
 
-[Live Demo](https://github.com/amishakumaripoly2003-creator/Drum-kit.git)
+[Live Demo](https://amishakumaripoly2003-creator.github.io/drum-kit/)
 
 ## 📸 Preview
 
